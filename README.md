@@ -3,7 +3,7 @@
 Cài các app/tool [tsudev](https://tsudev.com) trên Windows bằng [Scoop](https://scoop.sh) - không cần quyền quản trị.
 
 ```powershell
-scoop bucket add tsudev https://github.com/tsudev-org/scoop-bucket
+scoop bucket add tsudev https://github.com/tsumind-org/scoop-bucket
 scoop install tsudev/tsudev-trafficmonitor
 ```
 
@@ -23,15 +23,15 @@ Cập nhật: `scoop update *`. Gỡ: `scoop uninstall <gói>`.
 [`catalog.json`](catalog.json) (schema 1, cùng dạng `https://pkg.tsudev.com/catalog.json`) liệt kê mọi gói trong
 bucket: phiên bản, kiến trúc, lệnh, gói thay thế khi đổi tên (`replacedBy`), lệnh cài. Website `*.tsudev.com` và
 `install.ps1` của tsudev.com đọc tệp này lúc build qua
-`https://raw.githubusercontent.com/tsudev-org/scoop-bucket/main/catalog.json`. Sinh bằng `python3 tools/catalog.py`;
+`https://raw.githubusercontent.com/tsumind-org/scoop-bucket/main/catalog.json`. Sinh bằng `python3 tools/catalog.py`;
 CI từ chối nếu tệp cũ, `excavator` sinh lại cùng commit cập nhật manifest.
 
 ## Bảo mật
 
-- Mọi manifest ghim **SHA-256** của tệp tải về. Mã băm lấy từ `SHA256SUMS` của chính Release trên `tsudev-org`,
+- Mọi manifest ghim **SHA-256** của tệp tải về. Mã băm lấy từ `SHA256SUMS` của chính Release trên `tsumind-org`,
   không chép tay; Scoop từ chối cài nếu tệp không khớp.
 - Workflow `excavator` kiểm Release mới mỗi 6 giờ, **cài thử thật** trên Windows trước khi cập nhật manifest.
-- Quy ước đóng gói: [`tsudev-standards/docs/PACKAGING.md`](https://github.com/tsudev-org/tsudev-standards/blob/main/docs/PACKAGING.md).
+- Quy ước đóng gói: [`tsudev-standards/docs/PACKAGING.md`](https://github.com/tsumind-org/tsumind-standards/blob/main/docs/PACKAGING.md).
 - Báo lỗ hổng: theo `SECURITY.md` của repo sản phẩm tương ứng, không mở Issue công khai.
 
 ## Giấy phép
