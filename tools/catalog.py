@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 GOC = Path(__file__).resolve().parent.parent
-BUCKET = "https://github.com/tsudev-org/scoop-bucket"
+BUCKET = "https://github.com/tsumind-org/scoop-bucket"
 TEN = re.compile(r"[a-z][a-z0-9-]+")
 
 
