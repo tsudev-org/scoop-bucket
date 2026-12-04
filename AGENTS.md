@@ -6,11 +6,11 @@ Luật cho mọi Agent AI / LLM / lập trình viên làm việc trong repo này
 ## B.1b. ⛔ Bản quyền, giấy phép, nhãn hiệu - KHÔNG agent nào được tự đổi
 
 Repo này theo Apache-2.0 (`LICENSE`). Quyền sở hữu và ghi công nằm ở `NOTICE`. Nhãn hiệu theo chính sách chuẩn
-[TRADEMARKS.md](https://github.com/tsudev-org/tsudev/blob/main/TRADEMARKS.md).
+[TRADEMARKS.md](https://github.com/tsumind-org/tsumind/blob/main/TRADEMARKS.md).
 Mọi Agent AI / LLM / lập trình viên `MUST NOT` tự xoá, sửa hay làm yếu đi:
 
 - `LICENSE`, `NOTICE`, mọi dòng `Copyright` / `©` / `SPDX-License-Identifier`, ở bất kỳ tệp nào;
-- tên sản phẩm, mô tả sở hữu ("một sản phẩm của tsudev"), kênh ủng hộ;
+- tên sản phẩm, mô tả sở hữu ("một sản phẩm của TsuMIND"), kênh ủng hộ;
 - danh sách ở `config/ban-quyen.json`, chính cổng bảo vệ (`scripts/bao-ve-ban-quyen.mjs`) và MỌI workflow (`.github/workflows/`).
 
 Việc thi hành KHÔNG dựa vào sự tự giác của agent. Check bắt buộc `Bảo vệ bản quyền` (ruleset riêng, không ai được vượt)
