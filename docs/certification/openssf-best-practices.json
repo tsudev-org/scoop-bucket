@@ -78,11 +78,11 @@
    "The bucket is a rolling distribution: Scoop clones the repository and 'scoop update' pulls main, so every published state is identified by a unique git commit hash; each manifest also carries the unique version of the packaged product: https://github.com/tsumind-org/scoop-bucket/commits/main"
   ],
   "version_semver": [
-   "N/A",
+   "Unmet",
    "The bucket itself has no versioned releases (rolling, identified by commit hash); each manifest keeps the version scheme of the packaged product."
   ],
   "version_tags": [
-   "N/A",
+   "Unmet",
    "No versioned releases of the bucket itself; consumers always use the tip of main."
   ],
   "release_notes": [

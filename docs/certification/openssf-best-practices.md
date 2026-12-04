@@ -6,9 +6,9 @@ Mỗi `Met` có bằng chứng kiểm được trên `main`; chỗ chưa đạt 
 
 _English: self-certification answers for the OpenSSF Best Practices passing level; every `Met` links to evidence on `main`._
 
-- Hồ sơ: chưa tạo (chủ hồ sơ sẽ là user 61041 của bestpractices.dev, như mọi hồ sơ trong sổ `CERTIFICATION.md` mục 6)
+- Hồ sơ: [17475](https://www.bestpractices.dev/projects/17475) (tạo 04/12/2026; chủ hồ sơ user 61041 của bestpractices.dev, như mọi hồ sơ trong sổ `CERTIFICATION.md` mục 6)
 - Đối chiếu: 04/12/2026, bộ quy ước 13.28.0
-- **Kết quả**: đang soạn; chỉ chạy thử `new` + `fill` sau khi `CONTRIBUTING.md`, `SECURITY.md`, mẫu Issue có trên `main`; nộp khi chủ dự án ủy quyền
+- **Kết quả**: 04/12/2026 chạy thử `fill` (chưa nộp): điền đủ 67 tiêu chí, trang báo 97%; CHỜ chủ dự án ủy quyền nộp
 
 | Tiêu chí | Trạng thái | Bằng chứng / justification |
 | --- | --- | --- |
@@ -30,8 +30,8 @@ _English: self-certification answers for the OpenSSF Best Practices passing leve
 | `repo_interim` | Met | Every change is pushed to branches and merged into main through pull requests in the public repository: https://github.com/tsumind-org/scoop-bucket/pulls?q=is%3Apr |
 | `repo_distributed` | Met | git (a distributed version control system) on GitHub. |
 | `version_unique` | Met | The bucket is a rolling distribution: Scoop clones the repository and 'scoop update' pulls main, so every published state is identified by a unique git commit hash; each manifest also carries the unique version of the packaged product: https://github.com/tsumind-org/scoop-bucket/commits/main |
-| `version_semver` | N/A | The bucket itself has no versioned releases (rolling, identified by commit hash); each manifest keeps the version scheme of the packaged product. |
-| `version_tags` | N/A | No versioned releases of the bucket itself; consumers always use the tip of main. |
+| `version_semver` | Unmet | The bucket itself has no versioned releases (rolling, identified by commit hash); each manifest keeps the version scheme of the packaged product. |
+| `version_tags` | Unmet | No versioned releases of the bucket itself; consumers always use the tip of main. |
 | `release_notes` | N/A | There are no versioned releases: users always get the tip of main through 'scoop update'. Each change is a pull request with a description and a conventional commit message naming the package and version, visible in the commit log: https://github.com/tsumind-org/scoop-bucket/commits/main |
 | `release_notes_vulns` | N/A | No vulnerability with a CVE or similar public identifier has been fixed in this project. Such fixes would be published as a GitHub Security Advisory (SECURITY.md). |
 | `report_process` | Met | Bug reports go to GitHub Issues using the bug report form: https://github.com/tsumind-org/scoop-bucket/issues/new/choose |
@@ -80,4 +80,4 @@ _English: self-certification answers for the OpenSSF Best Practices passing leve
 | `dynamic_analysis_enable_assertions` | Met | tools/catalog.py validates its input and exits non-zero on any inconsistency; the unit tests assert these checks with negative cases, and Scoop aborts an install on hash mismatch. |
 | `dynamic_analysis_fixed` | Met | No exploitable medium or higher vulnerability has been found by testing; any finding would be fixed and turned into a regression test (CONTRIBUTING.md). |
 
-Tổng: 56 Met, 9 N/A, 2 Unmet (`warnings_strict`, `dynamic_analysis` là SUGGESTED, không chặn mức passing).
+Tổng: 56 Met, 7 N/A, 4 Unmet (`version_semver`, `version_tags`, `warnings_strict`, `dynamic_analysis` đều là SUGGESTED - trang không có N/A cho hai mục phiên bản; không chặn mức passing).
