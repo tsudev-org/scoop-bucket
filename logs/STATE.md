@@ -7,7 +7,7 @@
 
 - [ ] 👤 [OWNER] Phase TM9b: duyệt PR workflow/NOTICE/TRADEMARKS (cổng `Bảo vệ bản quyền`, tài khoản `nguyentrangtinhsu`)
       - đã mở PR #40 (workflow, liên kết nhãn hiệu, check-naming CI); `NOTICE` chờ chủ sở hữu quyết
-- [ ] 👤 [OWNER] Phase TM9d: Dependabot PR #37 (MAJOR checkout v4→v7, chạm workflow) - đề xuất đóng và làm PR nâng cấp riêng sau #40
+- [ ] 👤 [OWNER] Phase TM9d: duyệt PR #42 (nâng actions MAJOR, xếp chồng trên #40) và đóng Dependabot #37 (agent không được phép đóng PR)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen` (phiếu DUY1R) - PR riêng chờ chủ dự án
 - [ ] Phase TM9c: chờ `contact.tsumind.com`, `sound.tsumind.com`
 
