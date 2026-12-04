@@ -2,7 +2,7 @@
 
 - **Mã phiếu**: HD-0004
 - **Từ**: phiên tsutmylink (`agent-tsutmylink`, P8 M8), 04/12/2026 - **Đến**: phiên kế tiếp của `scoop-bucket`
-- **Trạng thái**: MỞ
+- **Trạng thái**: HOÀN THÀNH
 - **Ưu tiên / hạn**: vừa - trước 11/12/2026 (website sản phẩm chỉ in lệnh Scoop khi gói có trong `catalog.json`)
 - **AKB**: không
 
@@ -15,7 +15,7 @@ Authenticode** (chi phí 0); kiểm chứng bằng `SHA256SUMS.txt` (ký Sigstor
 
 ## 2. Việc cần làm
 
-- [ ] Thêm `bucket/tsutmylink.json` từ tệp đính kèm Release `tsutmylink_26.12.0401_scoop.json` (sinh bởi
+- [x] Thêm `bucket/tsutmylink.json` từ tệp đính kèm Release `tsutmylink_26.12.0401_scoop.json` (sinh bởi
       `packaging/tools/sinh_manifest.py`, ghim SHA-256 của chính tệp):
   - `version` `26.12.0401`, `homepage` `https://tmylink.tsumind.com`, `bin` `tmylink.exe`, lối tắt `Tsu Tmy LINK`.
   - `64bit.url` `https://github.com/TsuTmyLINK/tsutmylink/releases/download/v26.12.0401/tsutmylink_26.12.0401_windows-x64-portable.zip`,
@@ -25,8 +25,8 @@ Authenticode** (chi phí 0); kiểm chứng bằng `SHA256SUMS.txt` (ký Sigstor
   - `checkver` theo API `releases/latest` (regex tên tệp portable); `autoupdate.hash` lấy từ `SHA256SUMS.txt` (`$sha256\s+$basename`).
   - Đề xuất: `license` dạng object `{"identifier": "Proprietary", "url": "https://github.com/TsuTmyLINK/tsutmylink/blob/main/LICENSE"}`
     theo quy ước bucket (tệp sinh chỉ ghi chuỗi `Proprietary`) - nếu bucket đã có khuôn khác thì theo bucket.
-- [ ] Sinh lại `catalog.json` + README (tên hiển thị "Tsu Tmy LINK"); CI/excavator cài thử thật (`scoop install` → chạy → gỡ).
-- [ ] Điền "Kết quả", nhắn một dòng cho phiên tsutmylink. Khi gói vào `catalog.json`, phiên tsutmylink chạy `npm run kenh:cai` để trang
+- [x] Sinh lại `catalog.json` + README (tên hiển thị "Tsu Tmy LINK"); CI/excavator cài thử thật (`scoop install` → chạy → gỡ).
+- [x] Điền "Kết quả", nhắn một dòng cho phiên tsutmylink. Khi gói vào `catalog.json`, phiên tsutmylink chạy `npm run kenh:cai` để trang
       Tải về in lệnh `scoop bucket add tsumind https://github.com/tsumind-org/scoop-bucket` + `scoop install tsumind/tsutmylink`.
 
 ## 3. Bằng chứng
@@ -43,4 +43,6 @@ Authenticode** (chi phí 0); kiểm chứng bằng `SHA256SUMS.txt` (ký Sigstor
 
 ## 5. Kết quả
 
-<!-- Phiên scoop-bucket điền: ngày thêm gói, PR, kết quả cài thử, catalog.json. -->
+- 04/12/2026, PR #39 (đã gộp): `bucket/tsutmylink.json` chép từ `tsutmylink_26.12.0401_scoop.json` (tệp này khớp `SHA256SUMS.txt`). `license` viết dạng object `Proprietary` + URL; có thêm `notes` về việc chưa ký Authenticode và cách `gh attestation verify`.
+- CI `Cai thu that moi goi`: `'tsutmylink' (26.12.0401) was installed successfully!`. Gói đã có trong `catalog.json` (kho `tsumind`) ⇒ phiên tsutmylink chạy `npm run kenh:cai` được rồi.
+- Phiên tsutmylink không chạy lúc đóng phiếu, nên chưa nhắn được; phiếu này là nguồn sự thật.
