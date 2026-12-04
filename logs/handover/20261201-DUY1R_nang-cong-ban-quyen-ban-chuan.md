@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261201-DUY1R
 - **Từ**: phiên điều phối `tsumind-standards` (projects-40) - **Đến**: phiên repo `scoop-bucket`
 - **Thời điểm**: 01/12/2026
-- **Trạng thái**: MỞ - làm SAU khi bộ quy ước `v10.9.0` phát hành
+- **Trạng thái**: ĐANG XỬ LÝ - PR #52 chờ chủ sở hữu duyệt
 - **Nguồn**: ADR-0001 `docs/adr/0001-cong-ban-quyen-mien-tru-doi-ten.md`, `templates/ban-quyen/README.md`, `SECURITY_BASELINE.md` 12.5,
   `AGENT_PROTOCOL.md` 6.2 (bộ quy ước `v10.9.0`)
 
@@ -29,3 +29,10 @@ duyệt; LICENSE/NOTICE/chính cổng/cấu hình/workflow cổng không bao gi�
 - Bảng `doi_ten_duoc_phep` chỉ chứa cặp đổi tên đã có quyết định (D-18/D-19); thêm cặp mới = PR riêng, chủ dự án duyệt.
 - Không in token; `GH_TOKEN=$(gh auth token --user tsudev-tsudev) <lệnh>` (nhãn này = tài khoản `tsumind-tsudev`).
 - PR cần duyệt: ghi vào `logs/STATE.md` mục [OWNER] (hàng đợi), báo một lần cuối phiên.
+
+## 4. Kết quả (phiên scoop-bucket, 04/12/2026)
+
+- Đồng bộ: repo đã ở bộ quy ước `v13.28.0` (từ Phase TM9), không cần PR đồng bộ riêng.
+- PR #52 (`chore/nang-cong-ban-quyen`): chép nguyên văn cổng và test; thêm `doi_ten_duoc_phep` vào `config/ban-quyen.json`, giữ nguyên các khoá riêng.
+  `node --test` 27/27, `check-naming` STRICT đạt, `check-standards.sh` đạt. Cổng đỏ đúng thiết kế, chờ `nguyentrangtinhsu` duyệt.
+- Lệch một dòng: giữ `workflow_dispatch` trong `bao-ve-ban-quyen-tu-kiem.yml` (mục 5h) ⇒ mục 5d còn một lưu ý; phiếu LO-0012 gửi bộ quy ước sửa mẫu.
