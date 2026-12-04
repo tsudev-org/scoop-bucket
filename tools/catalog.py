@@ -18,6 +18,30 @@ from pathlib import Path
 GOC = Path(__file__).resolve().parent.parent
 BUCKET = "https://github.com/tsumind-org/scoop-bucket"
 TEN = re.compile(r"[a-z][a-z0-9-]+")
+# Gia tri lay tu Release (tag, ma bam) di vao manifest va catalog.json ma website doc: chi nhan khuon an toan,
+# sai thi dung (excavator chay tep nay truoc khi day len main) - phieu KN-0019.
+PHIEN_BAN = re.compile(r"[0-9][0-9A-Za-z.-]{0,63}")
+MA_BAM = re.compile(r"[0-9a-f]{64}")
+URL_TAI = re.compile(r"https://github\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+/releases/download/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+(#/[A-Za-z0-9._-]+)?")
+
+
+def kiem_manifest(ten: str, m: dict) -> None:
+    """Dung neu version, hash hoac url tai ve khong dung khuon (chong chen du lieu tu Release)."""
+    if not PHIEN_BAN.fullmatch(str(m.get("version", ""))):
+        sys.exit(f"{ten}: version sai khuon: {m.get('version')!r}")
+    cap = [m] + list(m.get("architecture", {}).values())
+    for c in cap:
+        urls, bams = c.get("url"), c.get("hash")
+        urls = [urls] if isinstance(urls, str) else urls or []
+        bams = [bams] if isinstance(bams, str) else bams or []
+        if len(urls) != len(bams):
+            sys.exit(f"{ten}: so url ({len(urls)}) khac so hash ({len(bams)})")
+        for u in urls:
+            if not URL_TAI.fullmatch(u):
+                sys.exit(f"{ten}: url tai ve sai khuon: {u!r}")
+        for h in bams:
+            if not MA_BAM.fullmatch(h.removeprefix("sha256:").lower()):
+                sys.exit(f"{ten}: hash sai khuon: {h!r}")
 
 
 def lenh(b) -> list[str]:
@@ -40,6 +64,7 @@ def build() -> dict:
         if not TEN.fullmatch(n):
             sys.exit(f"ten manifest sai khuon: {f.name}")
         m = json.loads(f.read_text(encoding="utf-8"))
+        kiem_manifest(n, m)
         notes = m.get("notes", [])
         notes = "\n".join(notes) if isinstance(notes, list) else notes
         moi = re.search(r"scoop install tsumind/([a-z0-9-]+)", notes or "")
