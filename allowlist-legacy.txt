@@ -19,8 +19,7 @@
 ^bucket/sound-db\.json:4:
 ^bucket/tsucontact\.json:4:
 
-# Thông báo bản quyền (NAMING_CONVENTION.md 21.2) + script cổng bản quyền (đổi khi nâng cổng theo .standards/templates/ban-quyen).
-^NOTICE:
+# Script cổng bản quyền (đổi khi nâng cổng theo .standards/templates/ban-quyen).
 ^scripts/bao-ve-ban-quyen\.mjs:
 # Mẫu thử của cổng bản quyền (dòng `Copyright ... tsudev` là dữ liệu thử; sửa dòng đó cũng bị cổng chặn) - đổi cùng PR nâng cổng bản quyền.
 ^scripts/bao-ve-ban-quyen\.test\.mjs:
