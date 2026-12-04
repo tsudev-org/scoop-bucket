@@ -42,6 +42,6 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 - [x] Đo 04/12/2026: Dependabot 0, secret scanning 0, code scanning 5 (đều là Scorecard)
 - [x] `docs/THREAT_MODEL.md` ghi rủi ro chấp nhận
-- [ ] Đóng #5 Fuzzing, #7 Maintained, #8 CII kèm trích dẫn, sau khi `docs/THREAT_MODEL.md` có trên `main`
+- [x] Đóng #5 Fuzzing, #7 Maintained, #8 CII kèm trích dẫn `docs/THREAT_MODEL.md` (04/12/2026)
 - [ ] #1 Branch-Protection, #6 Code-Review: KHÔNG đóng; chờ phiên điều phối áp ruleset ADR-0011
 - [ ] Lập hồ sơ OpenSSF Best Practices (phiếu HH1)
