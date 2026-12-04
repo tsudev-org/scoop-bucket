@@ -1,0 +1,14 @@
+name: Đề xuất / Proposal
+description: Thêm gói hoặc thay đổi cách bucket hoạt động. English or Vietnamese welcome.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: nhu-cau
+    attributes:
+      label: Nhu cầu / What do you need?
+    validations:
+      required: true
+  - type: textarea
+    id: phuong-an
+    attributes:
+      label: Phương án đề xuất / Proposed solution

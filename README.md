@@ -2,6 +2,11 @@
 
 Cài các app/tool [TsuMIND](https://tsumind.com) trên Windows bằng [Scoop](https://scoop.sh) - không cần quyền quản trị.
 
+_English: the official [Scoop](https://scoop.sh) bucket for TsuMIND Windows apps and tools. Every manifest pins the SHA-256 of the
+official release file; a scheduled workflow checks new releases and test-installs them on Windows before updating. Bug reports:
+[Issues](https://github.com/tsumind-org/scoop-bucket/issues/new/choose) (English or Vietnamese); contributing: [CONTRIBUTING.md](CONTRIBUTING.md);
+security: [SECURITY.md](SECURITY.md)._
+
 ```powershell
 scoop bucket add tsumind https://github.com/tsumind-org/scoop-bucket
 scoop install tsumind/tsutramon
@@ -34,7 +39,9 @@ CI từ chối nếu tệp cũ, `excavator` sinh lại cùng commit cập nhật
   tay; Scoop từ chối cài nếu tệp không khớp.
 - Workflow `excavator` kiểm Release mới mỗi 6 giờ, **cài thử thật** trên Windows trước khi cập nhật manifest.
 - Quy ước đóng gói: [`tsumind-standards/docs/PACKAGING.md`](https://github.com/tsumind-org/tsumind-standards/blob/main/docs/PACKAGING.md).
-- Báo lỗ hổng: theo `SECURITY.md` của repo sản phẩm tương ứng, không mở Issue công khai.
+- Báo lỗ hổng của bucket (manifest, mã băm, excavator): [`SECURITY.md`](SECURITY.md); lỗ hổng của ứng dụng: theo `SECURITY.md` của repo
+  sản phẩm tương ứng. Không mở Issue công khai.
+- Báo lỗi, đóng góp: [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Giấy phép
 

@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261203-HH1-scoop-bucket (`HD` + yêu cầu chủ dự án; Phase HH1 ở bộ quy ước)
 - **Từ**: `tsumind-org/tsumind-standards` (phiên `tsudev-standards`) - **Đến**: `tsumind-org/scoop-bucket` (`~/projects/scoop-bucket`)
 - **Thời điểm**: 03/12/2026
-- **Trạng thái**: MỞ
+- **Trạng thái**: ĐANG LÀM (mục 1-2 đã soạn, chờ gộp PR + chạy thử công cụ BP)
 - **Ưu tiên / hạn**: trung bình - lập kế hoạch trong 7 ngày (10/12/2026); hồ sơ theo hạn trong kế hoạch
 - **Chuẩn**: bộ quy ước `13.2.0` - ADR-0012, `docs/CERTIFICATION.md` (PR tsumind-standards #204; trước khi gộp đọc trên nhánh `hh1-chuong-trinh-huy-hieu`)
 
@@ -41,4 +41,10 @@ hiệu/bản quyền (OpenSSF Best Practices, Microsoft, Google, nền tảng kh
 
 ## 7. Kết quả (phiên nhận điền)
 
-- 
+- 04/12/2026 (phiên `scoop-bucket`):
+  - Mục 1: `docs/PLAN.md` có `## Kế hoạch huy hiệu` (C1, C2, C5 áp dụng; C3 không áp dụng vì repo không có Release; C4, C6-C9 không áp dụng; C10/C11 có phí).
+  - Mục 2: repo Public, chưa có hồ sơ BP (tra `projects.json?url=` trả `[]`). Đã làm cho đạt tiêu chí MUST: `CONTRIBUTING.md` (chính sách test),
+    `SECURITY.md` (báo riêng tư đã bật), `.github/ISSUE_TEMPLATE/`, tóm tắt English trong README. Hồ sơ `docs/certification/openssf-best-practices.{json,md}`:
+    56 Met, 9 N/A, 2 Unmet (`warnings_strict`, `dynamic_analysis` - SUGGESTED). Còn: gộp PR ⇒ 👤 đăng nhập ⇒ chạy thử `new` + `fill`; NỘP chờ ủy quyền.
+  - Mục 3: không có hồ sơ cửa hàng (repo chính là kênh Scoop).
+  - Mục 4: repo đang ở bộ quy ước 13.28.0 (> 13.2.0).

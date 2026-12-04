@@ -8,6 +8,7 @@
 - [ ] Phase TM9d: PR #42 đã gộp; còn kiểm bước `git push` của excavator (checkout v7) ở lượt đầu tiên có bản mới
 - [ ] Phase RQ1: cảnh báo Scorecard #1, #6 chờ ruleset ADR-0011 (phiên điều phối); hồ sơ OpenSSF (HH1)
 - [ ] [OWNER] 👤 Duyệt PR #52 nâng cổng bản quyền (phiếu DUY1R) bằng `nguyentrangtinhsu`, rồi chạy lại check `Bảo vệ bản quyền`; sau khi gộp đóng phiếu DUY1R
+- [ ] Phase HH1: PR hồ sơ huy hiệu chờ gộp; sau đó 👤 đăng nhập hồ sơ trình duyệt BP ⇒ chạy thử `bp-wsl.cjs new` + `fill`; nộp khi chủ dự án ủy quyền
 - [ ] Phase TM9c: chờ `contact.tsumind.com`, `sound.tsumind.com` (04/12/2026 19:15: chưa có DNS)
 
 ## Đang thực hiện
@@ -17,6 +18,7 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - Phiếu HH1: thêm `## Kế hoạch huy hiệu` vào PLAN; thêm `CONTRIBUTING.md`, `SECURITY.md`, mẫu Issue, tóm tắt English trong README; soạn hồ sơ OpenSSF (`docs/certification/`, 56 Met / 9 N/A / 2 Unmet SUGGESTED).
 - 04/12/2026 - Mở PR #52 nâng cổng bản quyền lên bản chuẩn (`doi_ten_duoc_phep`, vá lỗ `-- Copyright`); phiếu LO-0012 gửi bộ quy ước (mẫu tự kiểm thiếu `workflow_dispatch`). HD-0009: phiên bộ quy ước báo đã xử lý, repo này không phải làm gì.
 - 04/12/2026 - `NOTICE` đổi sang tên TsuMIND (PR #50, chủ sở hữu duyệt); phiếu HD-0009 gửi bộ quy ước về tên cũ của dự án gốc.
 - 04/12/2026 - Phiếu LO-0009 xong: PR #48 (chủ sở hữu duyệt) gộp; excavator lọc dữ liệu Release trước khi cài thử.

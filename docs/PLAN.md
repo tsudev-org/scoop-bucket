@@ -51,3 +51,25 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 - [x] Rà 9 manifest, `tools/catalog.py`, excavator: không có chỗ chèn mã; siết mã băm, thêm test ca chèn mã
 - [x] 👤 Chủ sở hữu duyệt PR #48 (excavator lọc trước khi cài thử, CI chạy test); đã gộp 04/12/2026, excavator xanh (run 47335529463)
+
+## Phase HH1 - Kế hoạch huy hiệu + hồ sơ OpenSSF (phiếu 20261203-HH1)
+
+- [x] Mục `## Kế hoạch huy hiệu` (dưới) theo `CERTIFICATION.md` mục 3; loại sản phẩm: công cụ/bucket ⇒ C1-C3, C5
+- [x] Làm cho đạt tiêu chí MUST trước khi khai: `CONTRIBUTING.md` (chính sách test), `SECURITY.md` (báo riêng tư), mẫu Issue, tóm tắt English trong README
+- [x] Soạn `docs/certification/openssf-best-practices.{json,md}`
+- [ ] Sau khi PR gộp vào `main`: chạy thử `bp-wsl.cjs new` + `fill` (chưa `--submit`) - 👤 đăng nhập hồ sơ trình duyệt; ghi id
+- [ ] NỘP chỉ khi chủ dự án ủy quyền cho đúng repo này (ADR-0012 mục 2.5)
+
+## Kế hoạch huy hiệu
+
+| Mã | Huy hiệu | Trạng thái | Hồ sơ | Hạn | Người làm |
+| --- | --- | --- | --- | --- | --- |
+| C1 | OpenSSF Best Practices | đang soạn (chưa có id) ⇒ passing | `docs/certification/openssf-best-practices.md` | 31/12/2026 | agent + 👤 đăng nhập |
+| C2 | OpenSSF Scorecard | đang chạy (`scorecard.yml` ghim SHA); cảnh báo còn lại có lý do ở `docs/THREAT_MODEL.md` | `.github/workflows/scorecard.yml` | liên tục | agent |
+| C3 | Chữ ký + chứng thực bản phát hành | không áp dụng: repo không có Release (gói là manifest trỏ tới Release đã ký của repo sản phẩm) | - | - | - |
+| C4 | Microsoft Store | không áp dụng: không phải app | - | - | - |
+| C5 | winget-pkgs / Scoop | đạt: chính repo này là kênh Scoop, `excavator` cập nhật mỗi bản | `bucket/` | liên tục | agent (CI) |
+| C6-C9 | Ký mã, WDSI, Google Play, Search Console | không áp dụng: không có tệp thực thi, app Android hay website riêng | - | - | - |
+| C10 | Nhãn hiệu | không áp dụng: có phí (nguyên tắc chi phí 0) | - | - | - |
+| C11 | Quyền tác giả | không áp dụng: có phí (nguyên tắc chi phí 0) | - | - | - |
+
