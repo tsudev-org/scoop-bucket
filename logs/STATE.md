@@ -7,7 +7,6 @@
 
 - [ ] Phase TM9d: PR #42 đã gộp; còn kiểm bước `git push` của excavator (checkout v7) ở lượt đầu tiên có bản mới
 - [ ] Phase RQ1: cảnh báo Scorecard #1, #6 chờ ruleset ADR-0011 (phiên điều phối); hồ sơ OpenSSF (HH1)
-- [ ] [OWNER] 👤 Duyệt PR #52 nâng cổng bản quyền (phiếu DUY1R) bằng `nguyentrangtinhsu`, rồi chạy lại check `Bảo vệ bản quyền`; sau khi gộp đóng phiếu DUY1R
 - [ ] Phase TM9c: chờ `contact.tsumind.com`, `sound.tsumind.com` (04/12/2026 19:15: chưa có DNS)
 
 ## Đang thực hiện
@@ -17,6 +16,7 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - PR #52 nâng cổng bản quyền gộp (`c420792`) sau khi chủ sở hữu duyệt; phiếu DUY1R HOÀN THÀNH. Phase TM9b chỉ còn ô NOTICE/TRADEMARKS (đã xong thực tế, giữ trống vì cổng chặn sửa dòng đó).
 - 04/12/2026 - Phase HH1 xong: nộp hồ sơ OpenSSF 17475 (chủ dự án ủy quyền) ⇒ passing 100%, huy hiệu vào README; phiếu HH1 HOÀN THÀNH. Gửi phiếu HD-0014 tới bộ quy ước (kiểm hồ sơ bảo mật + tự nộp OpenSSF ở mọi dự án).
 - 04/12/2026 - PR #54 gộp (`2a58fd1`); tạo hồ sơ OpenSSF id 17475, chạy thử `fill` đủ ô (100%), chưa nộp. `version_semver`/`version_tags` đổi N/A ⇒ Unmet (trang không có N/A).
 - 04/12/2026 - Phiếu HH1: thêm `## Kế hoạch huy hiệu` vào PLAN; thêm `CONTRIBUTING.md`, `SECURITY.md`, mẫu Issue, tóm tắt English trong README; soạn hồ sơ OpenSSF (`docs/certification/`, 56 Met / 9 N/A / 2 Unmet SUGGESTED).
