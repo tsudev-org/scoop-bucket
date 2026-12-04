@@ -11,17 +11,17 @@ Kế hoạch theo Phase (AGENT_PROTOCOL.md mục 4.3). Nguồn việc: phiếu t
 - [x] Thêm `tsutmylink` `26.12.0401` (HD-0004), SHA-256 khớp `SHA256SUMS.txt` của Release
 - [x] Tên kho Scoop `tsumind` trong `catalog.json`/README (PACKAGING.md mục 1.1); trang chủ `*.tsumind.com` nào trả 200 thì đổi
 - [x] `NAMING_LEGACY=full NAMING_STRICT=1 .standards/scripts/check-naming.sh` đạt (chỗ giữ khai `allowlist-legacy.txt`)
-- [ ] PR chính xanh (catalog + cài thử thật trên Windows) và gộp
-- [ ] excavator chạy lại xanh sau khi gộp
-- [ ] Phiếu WEB cho website chính (catalog đổi tên gói) + nhắn phiên tsutmylink
+- [x] PR chính xanh (catalog + cài thử thật trên Windows) và gộp - PR #39
+- [x] excavator chạy lại xanh sau khi gộp - run 47327660612
+- [x] Phiếu WEB-0004 cho website chính (catalog đổi tên gói); kết quả HD-0004 ghi trong phiếu (phiên tsutmylink không chạy)
 
 Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catalog.json khớp bucket.
 
 ## Phase TM9b - Phần thuộc cổng `Bảo vệ bản quyền` (chờ chủ sở hữu duyệt)
 
-- [ ] PR riêng: bật `check-naming` (STRICT, LEGACY=full) trong `ci.yml`; `excavator.yml` đổi tên bot `tsumind-bot` + chú thích;
+- [ ] PR #40 (đã mở, chờ duyệt): bật `check-naming` (STRICT, LEGACY=full) trong `ci.yml`; `excavator.yml` đổi tên bot `tsumind-bot` + chú thích;
       `scorecard.yml`, `bao-ve-ban-quyen.yml` chú thích tên mới; `bao-ve-ban-quyen-tu-kiem.yml` thêm `workflow_dispatch`
-- [ ] Cùng PR: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13, `NOTICE` tên TsuMIND
+- [ ] Cùng PR #40: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13. `NOTICE`: chủ sở hữu quyết (mục 21.2 giữ thông báo bản quyền)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen/` (thêm `doi_ten_duoc_phep`) - PR riêng, chủ dự án duyệt
 - [ ] Sau khi gộp: gỡ các dòng tương ứng khỏi `allowlist-legacy.txt`
 
@@ -29,3 +29,7 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 - [ ] `contact.tsumind.com`, `sound.tsumind.com` trả 200 (repo tsucontact, sound-db dựng) ⇒ đổi `homepage`, gỡ allowlist
 - [ ] Bản phát hành mới của tsucwico/tsufiles đổi tên tệp sang tên mới ⇒ excavator tự nhận (regex nhận cả hai), gỡ allowlist
+
+## Phase TM9d - Dependabot #37 (MAJOR, chờ chủ dự án)
+
+- [ ] PR #37 nâng `actions/checkout` v4 → v7 (MAJOR) + scorecard/codeql: theo ADR-0004 làm PR nâng cấp riêng sau khi #40 gộp

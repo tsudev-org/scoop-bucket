@@ -5,18 +5,19 @@
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] Phase TM9: gộp PR chính, kiểm excavator xanh (docs/PLAN.md)
-- [ ] 👤 [OWNER] Phase TM9b: duyệt PR workflow/NOTICE/TRADEMARKS (cổng `Bảo vệ bản quyền`, tài khoản `nguyentrangtinhsu`)
+- [ ] 👤 [OWNER] Phase TM9b: duyệt PR #40 (workflow, TRADEMARKS, check-naming CI; cổng `Bảo vệ bản quyền`, tài khoản `nguyentrangtinhsu`); quyết đổi `NOTICE`
+- [ ] 👤 [OWNER] Phase TM9d: Dependabot PR #37 (MAJOR checkout v4→v7, chạm workflow) - đề xuất đóng và làm PR nâng cấp riêng sau #40
+- [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen` (phiếu DUY1R) - PR riêng chờ chủ dự án
 - [ ] Phase TM9c: chờ `contact.tsumind.com`, `sound.tsumind.com`
 
 ## Đang thực hiện
 
 | Task | Agent | Bắt đầu |
 | --- | --- | --- |
-| Phase TM9 | scoop-bucket-c5 | 18:32 04/12/2026 |
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - Phase TM9 xong: PR #39 gộp, cài thử 9/9, excavator xanh; phiếu HD-0004, DP-0006 HOÀN THÀNH; HD-0007 chờ PR #40; phiếu WEB-0004 gửi website chính.
 - 04/12/2026 - Đồng bộ bộ quy ước v13.28.0; đổi tên gói sang TsuMIND (HD-0007, DP-0006); thêm `tsutmylink` (HD-0004);
   thêm `.gitignore`, `logs/LOCKS.md`, `docs/PLAN.md`, `allowlist-legacy.txt`; commit `logs/handover/` (phiếu CT0).
 
