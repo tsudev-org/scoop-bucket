@@ -19,7 +19,7 @@ GOC = Path(__file__).resolve().parent.parent
 BUCKET = "https://github.com/tsumind-org/scoop-bucket"
 TEN = re.compile(r"[a-z][a-z0-9-]+")
 # Gia tri lay tu Release (tag, ma bam) di vao manifest va catalog.json ma website doc: chi nhan khuon an toan,
-# sai thi dung (excavator chay tep nay truoc khi day len main) - phieu KN-0019.
+# sai thi dung (excavator chay tep nay truoc khi cai thu va day len main) - phieu KN-0019, LO-0009.
 PHIEN_BAN = re.compile(r"[0-9][0-9A-Za-z.-]{0,63}")
 MA_BAM = re.compile(r"[0-9a-f]{64}")
 URL_TAI = re.compile(r"https://github\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+/releases/download/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+(#/[A-Za-z0-9._-]+)?")
@@ -40,7 +40,7 @@ def kiem_manifest(ten: str, m: dict) -> None:
             if not URL_TAI.fullmatch(u):
                 sys.exit(f"{ten}: url tai ve sai khuon: {u!r}")
         for h in bams:
-            if not MA_BAM.fullmatch(h.removeprefix("sha256:").lower()):
+            if not MA_BAM.fullmatch(h):
                 sys.exit(f"{ten}: hash sai khuon: {h!r}")
 
 

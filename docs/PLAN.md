@@ -45,3 +45,8 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 - [x] Đóng #5 Fuzzing, #7 Maintained, #8 CII kèm trích dẫn `docs/THREAT_MODEL.md` (04/12/2026)
 - [ ] #1 Branch-Protection, #6 Code-Review: KHÔNG đóng; chờ phiên điều phối áp ruleset ADR-0011
 - [ ] Lập hồ sơ OpenSSF Best Practices (phiếu HH1)
+
+## Phase LO9 - Lọc dữ liệu Release trước manifest (phiếu LO-0009)
+
+- [x] Rà 9 manifest, `tools/catalog.py`, excavator: không có chỗ chèn mã; siết mã băm, thêm test ca chèn mã
+- [ ] 👤 Chủ sở hữu duyệt PR (excavator lọc trước khi cài thử, CI chạy test), rồi gộp
