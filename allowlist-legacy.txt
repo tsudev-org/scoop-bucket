@@ -19,9 +19,9 @@
 ^bucket/sound-db\.json:4:
 ^bucket/tsucontact\.json:4:
 
-# Script cổng bản quyền (đổi khi nâng cổng theo .standards/templates/ban-quyen).
-^scripts/bao-ve-ban-quyen\.mjs:
-# Mẫu thử của cổng bản quyền (dòng `Copyright ... tsudev` là dữ liệu thử; sửa dòng đó cũng bị cổng chặn) - đổi cùng PR nâng cổng bản quyền.
+# Bảng đổi tên của cổng bản quyền: cột "cũ" bắt buộc là tên cũ (ADR-0001 bộ quy ước).
+^config/ban-quyen\.json:2[3-8]:
+# Dữ liệu thử của cổng bản quyền (bản chuẩn, chép nguyên văn).
 ^scripts/bao-ve-ban-quyen\.test\.mjs:
 
 # Bản sao script của bộ quy ước (sync-standards.sh ghi đè) - không sửa tay.
