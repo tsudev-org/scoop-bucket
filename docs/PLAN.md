@@ -24,6 +24,7 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 - [ ] Cùng PR: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13, `NOTICE` tên TsuMIND
       (đã gộp trong PR #40; `NOTICE` đã gộp trong PR #50 - mục này XONG; giữ ô trống vì cổng bản quyền chặn sửa dòng trên; phiếu HD-0009)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen/` (thêm `doi_ten_duoc_phep`) - PR riêng, chủ dự án duyệt
+      (PR #52 mở 04/12/2026, mọi check khác xanh, test 27/27; 👤 chờ `nguyentrangtinhsu` duyệt; giữ `workflow_dispatch` - phiếu LO-0012 gửi bộ quy ước)
 - [x] Sau khi gộp: gỡ các dòng tương ứng khỏi `allowlist-legacy.txt`
 
 ## Phase TM9c - Host chưa có bản tsumind.com
