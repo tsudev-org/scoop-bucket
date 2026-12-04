@@ -1,0 +1,33 @@
+name: Báo lỗi gói / Bug report
+description: Gói không cài hoặc không cập nhật được (sai mã băm, sai URL, checkver hỏng). English or Vietnamese welcome.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lỗi của chính ứng dụng ⇒ báo ở repo sản phẩm. Lỗ hổng bảo mật ⇒ KHÔNG báo ở đây, xem SECURITY.md.
+        Bugs in the application itself belong in the product repository. Security issues: see SECURITY.md, not here.
+  - type: input
+    id: goi
+    attributes:
+      label: Gói / Package
+      placeholder: tsumind/tsufiles
+    validations:
+      required: true
+  - type: input
+    id: phien-ban
+    attributes:
+      label: Phiên bản / Version
+      placeholder: "scoop info tsumind/<gói>"
+  - type: textarea
+    id: lenh
+    attributes:
+      label: Lệnh đã chạy và thông báo lỗi / Command and error output
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: moi-truong
+    attributes:
+      label: Môi trường / Environment
+      description: Windows (phiên bản, kiến trúc), `scoop --version`

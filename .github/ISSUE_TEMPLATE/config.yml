@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Báo lỗ hổng bảo mật (riêng tư) / Report a vulnerability (private)
+    url: https://github.com/tsumind-org/scoop-bucket/security/advisories/new
+    about: Không mở Issue công khai cho lỗ hổng. Do not open a public issue for vulnerabilities.
