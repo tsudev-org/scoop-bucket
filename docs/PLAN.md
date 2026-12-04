@@ -33,4 +33,6 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 ## Phase TM9d - Dependabot #37 (MAJOR, chờ chủ dự án)
 
-- [ ] PR #37 nâng `actions/checkout` v4 → v7 (MAJOR) + scorecard/codeql: theo ADR-0004 làm PR nâng cấp riêng sau khi #40 gộp
+- [x] PR nâng cấp riêng #42 (xếp chồng trên #40): checkout v7.0.1, scorecard-action v2.6.0, codeql upload-sarif; SHA khớp tag, đã rà thay đổi phá vỡ
+- [ ] 👤 Chủ sở hữu duyệt #40 rồi #42; đóng Dependabot #37 (agent bị chặn đóng PR)
+- [ ] Sau lượt excavator cập nhật thật đầu tiên trên main: kiểm bước `git push` với checkout v7 (secret `bot` chỉ có trên main)
