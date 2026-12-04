@@ -5,7 +5,6 @@
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] 👤 [OWNER] Phase TM9b: duyệt PR đổi `NOTICE` sang tên TsuMIND (chủ dự án chốt 04/12/2026)
 - [ ] Phase TM9d: PR #42 đã gộp; còn kiểm bước `git push` của excavator (checkout v7) ở lượt đầu tiên có bản mới
 - [ ] Phase RQ1: cảnh báo Scorecard #1, #6 chờ ruleset ADR-0011 (phiên điều phối); hồ sơ OpenSSF (HH1)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen` (phiếu DUY1R) - PR riêng chờ chủ dự án
@@ -18,6 +17,7 @@
 
 ## Đã hoàn thành (mới nhất trên cùng)
 
+- 04/12/2026 - `NOTICE` đổi sang tên TsuMIND (PR #50, chủ sở hữu duyệt); phiếu HD-0009 gửi bộ quy ước về tên cũ của dự án gốc.
 - 04/12/2026 - Phiếu LO-0009 xong: PR #48 (chủ sở hữu duyệt) gộp; excavator lọc dữ liệu Release trước khi cài thử.
 - 04/12/2026 - Gộp PR #40, #42 (chủ sở hữu duyệt đúng commit đầu nhánh, cổng `Bảo vệ bản quyền` chạy lại đạt); CI `main` và excavator xanh.
 - 04/12/2026 - Phase TM9 xong: PR #39 gộp, cài thử 9/9, excavator xanh; phiếu HD-0004, DP-0006 HOÀN THÀNH; HD-0007 chờ PR #40; phiếu WEB-0004 gửi website chính.
