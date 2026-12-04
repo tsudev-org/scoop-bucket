@@ -250,7 +250,3 @@ crash-*.log
 # --- Python (tools/catalog.py) ---
 __pycache__/
 *.pyc
-
-# Chờ PR chủ sở hữu duyệt (Phase TM9b) - tạm không theo dõi
-/scripts/check-standards.sh
-/logs/handover/20261201-DUY1R_nang-cong-ban-quyen-ban-chuan.md
