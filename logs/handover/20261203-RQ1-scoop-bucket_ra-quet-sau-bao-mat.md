@@ -58,9 +58,9 @@ Script: `.standards/scripts/gh-ra-quet.sh` sau khi sync `v13.0.0`; trước đó
 
 ## 7. Kết quả (phiên nhận điền)
 
-- **Trước / sau** (code scanning · Dependabot · secret · PR Dependabot · workflow đỏ · audit · gitleaks · tsuguard):
+- **Trước / sau** (code scanning · Dependabot · secret · PR Dependabot · workflow đỏ · audit · gitleaks · tsuguard): code scanning 5 → 2, Dependabot 0, secret 0, PR Dependabot 1 → 0, excavator đỏ → xanh. Chưa đo: audit, gitleaks toàn lịch sử, tsuguard toàn lịch sử.
 - **PR**:
-- **Dismiss có lý do** (số cảnh báo + mục `THREAT_MODEL.md`):
+- **Dismiss có lý do** (số cảnh báo + mục `THREAT_MODEL.md`): #5 Fuzzing, #7 Maintained, #8 CII - mục 3.2. Giữ mở #1 Branch-Protection, #6 Code-Review (ruleset ADR-0011).
 - **Điều kiện ADR-0011 2.4** (`nguoi-duyet` có `write`? PR mở bị ảnh hưởng?):
 - **Ngày**:
 - **Ghi chú cho phiên gửi**:
