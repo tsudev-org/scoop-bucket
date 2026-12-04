@@ -34,5 +34,14 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 ## Phase TM9d - Dependabot #37 (MAJOR, chờ chủ dự án)
 
 - [x] PR nâng cấp riêng #42 (xếp chồng trên #40): checkout v7.0.1, scorecard-action v2.6.0, codeql upload-sarif; SHA khớp tag, đã rà thay đổi phá vỡ
-- [ ] 👤 Chủ sở hữu duyệt #40 rồi #42; đóng Dependabot #37 (agent bị chặn đóng PR)
+- [x] Đóng Dependabot #37 (chủ dự án cho phép 04/12/2026)
+- [ ] 👤 Chủ sở hữu duyệt #40 rồi #42
 - [ ] Sau lượt excavator cập nhật thật đầu tiên trên main: kiểm bước `git push` với checkout v7 (secret `bot` chỉ có trên main)
+
+## Phase RQ1 - Cảnh báo bảo mật trên GitHub (phiếu RQ1)
+
+- [x] Đo 04/12/2026: Dependabot 0, secret scanning 0, code scanning 5 (đều là Scorecard)
+- [x] `docs/THREAT_MODEL.md` ghi rủi ro chấp nhận
+- [ ] Đóng #5 Fuzzing, #7 Maintained, #8 CII kèm trích dẫn, sau khi `docs/THREAT_MODEL.md` có trên `main`
+- [ ] #1 Branch-Protection, #6 Code-Review: KHÔNG đóng; chờ phiên điều phối áp ruleset ADR-0011
+- [ ] Lập hồ sơ OpenSSF Best Practices (phiếu HH1)

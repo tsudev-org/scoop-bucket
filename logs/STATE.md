@@ -7,7 +7,8 @@
 
 - [ ] 👤 [OWNER] Phase TM9b: duyệt PR workflow/NOTICE/TRADEMARKS (cổng `Bảo vệ bản quyền`, tài khoản `nguyentrangtinhsu`)
       - đã mở PR #40 (workflow, liên kết nhãn hiệu, check-naming CI); `NOTICE` chờ chủ sở hữu quyết
-- [ ] 👤 [OWNER] Phase TM9d: duyệt PR #42 (nâng actions MAJOR, xếp chồng trên #40) và đóng Dependabot #37 (agent không được phép đóng PR)
+- [ ] 👤 [OWNER] Phase TM9d: duyệt PR #42 (nâng actions MAJOR, xếp chồng trên #40); Dependabot #37 đã đóng
+- [ ] Phase RQ1: cảnh báo Scorecard #1, #6 chờ ruleset ADR-0011 (phiên điều phối); hồ sơ OpenSSF (HH1)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen` (phiếu DUY1R) - PR riêng chờ chủ dự án
 - [ ] Phase TM9c: chờ `contact.tsumind.com`, `sound.tsumind.com`
 
