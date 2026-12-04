@@ -8,7 +8,7 @@ _English: self-certification answers for the OpenSSF Best Practices passing leve
 
 - Hồ sơ: [17475](https://www.bestpractices.dev/projects/17475) (tạo 04/12/2026; chủ hồ sơ user 61041 của bestpractices.dev, như mọi hồ sơ trong sổ `CERTIFICATION.md` mục 6)
 - Đối chiếu: 04/12/2026, bộ quy ước 13.28.0
-- **Kết quả**: 04/12/2026 chạy thử `fill` (chưa nộp): điền đủ 67 tiêu chí, trang báo 97%; CHỜ chủ dự án ủy quyền nộp
+- **Kết quả**: NỘP 04/12/2026 (chủ dự án ủy quyền) ⇒ được cấp **passing** (100%; silver 13%)
 
 | Tiêu chí | Trạng thái | Bằng chứng / justification |
 | --- | --- | --- |

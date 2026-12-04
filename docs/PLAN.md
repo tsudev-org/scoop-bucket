@@ -58,13 +58,13 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 - [x] Làm cho đạt tiêu chí MUST trước khi khai: `CONTRIBUTING.md` (chính sách test), `SECURITY.md` (báo riêng tư), mẫu Issue, tóm tắt English trong README
 - [x] Soạn `docs/certification/openssf-best-practices.{json,md}`
 - [x] Sau khi PR #54 gộp: `bp-wsl.cjs new` ⇒ id **17475**; chạy thử `fill` (chưa `--submit`): đủ ô, trang báo 100% (04/12/2026)
-- [ ] NỘP chỉ khi chủ dự án ủy quyền cho đúng repo này (ADR-0012 mục 2.5)
+- [x] NỘP 04/12/2026 (chủ dự án ủy quyền) ⇒ **passing** 100%; huy hiệu trong README
 
 ## Kế hoạch huy hiệu
 
 | Mã | Huy hiệu | Trạng thái | Hồ sơ | Hạn | Người làm |
 | --- | --- | --- | --- | --- | --- |
-| C1 | OpenSSF Best Practices | đã điền thử, chờ ủy quyền nộp (id 17475) ⇒ passing | `docs/certification/openssf-best-practices.md` | 31/12/2026 | agent + 👤 đăng nhập |
+| C1 | OpenSSF Best Practices | đạt passing (17475) ⇒ silver | `docs/certification/openssf-best-practices.md` | silver: 30/06/2027 | agent + 👤 đăng nhập |
 | C2 | OpenSSF Scorecard | đang chạy (`scorecard.yml` ghim SHA); cảnh báo còn lại có lý do ở `docs/THREAT_MODEL.md` | `.github/workflows/scorecard.yml` | liên tục | agent |
 | C3 | Chữ ký + chứng thực bản phát hành | không áp dụng: repo không có Release (gói là manifest trỏ tới Release đã ký của repo sản phẩm) | - | - | - |
 | C4 | Microsoft Store | không áp dụng: không phải app | - | - | - |
