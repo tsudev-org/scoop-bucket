@@ -49,4 +49,4 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 ## Phase LO9 - Lọc dữ liệu Release trước manifest (phiếu LO-0009)
 
 - [x] Rà 9 manifest, `tools/catalog.py`, excavator: không có chỗ chèn mã; siết mã băm, thêm test ca chèn mã
-- [ ] 👤 Chủ sở hữu duyệt PR (excavator lọc trước khi cài thử, CI chạy test), rồi gộp
+- [x] 👤 Chủ sở hữu duyệt PR #48 (excavator lọc trước khi cài thử, CI chạy test); đã gộp 04/12/2026, excavator xanh (run 47335529463)

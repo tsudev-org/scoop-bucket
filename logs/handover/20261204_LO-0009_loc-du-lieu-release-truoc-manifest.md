@@ -3,7 +3,7 @@
 - **Mã phiếu**: LO-0009
 - **Từ**: bộ quy ước `tsumind-standards` - **Đến**: `scoop-bucket`
 - **Thời điểm**: 04/12/2026
-- **Trạng thái**: ĐANG XỬ LÝ (PR chờ chủ sở hữu duyệt vì chạm workflow)
+- **Trạng thái**: HOÀN THÀNH (PR #48, `0153be1`)
 - **Ưu tiên**: cao (bảo mật chuỗi cung ứng)
 - **Căn cứ**: `PACKAGING.md` v1.6.0 mục 4 điểm 2, phiếu `KN-0019`, bản vá mẫu `tsumind-org/homebrew-tap#20`
 
