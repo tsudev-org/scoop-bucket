@@ -5,8 +5,7 @@
 
 ## Hàng đợi task (làm từ trên xuống)
 
-- [ ] 👤 [OWNER] Phase TM9b: duyệt PR workflow/NOTICE/TRADEMARKS (cổng `Bảo vệ bản quyền`, tài khoản `nguyentrangtinhsu`)
-      - PR #40 ĐÃ DUYỆT + GỘP 04/12/2026 (workflow, liên kết nhãn hiệu, check-naming CI); chỉ còn `NOTICE` chờ chủ sở hữu quyết
+- [ ] 👤 [OWNER] Phase TM9b: duyệt PR đổi `NOTICE` sang tên TsuMIND (chủ dự án chốt 04/12/2026)
 - [ ] Phase TM9d: PR #42 đã gộp; còn kiểm bước `git push` của excavator (checkout v7) ở lượt đầu tiên có bản mới
 - [ ] Phase RQ1: cảnh báo Scorecard #1, #6 chờ ruleset ADR-0011 (phiên điều phối); hồ sơ OpenSSF (HH1)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen` (phiếu DUY1R) - PR riêng chờ chủ dự án
