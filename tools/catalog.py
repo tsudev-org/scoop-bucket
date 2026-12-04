@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Sinh catalog.json (danh muc may doc, schema 1) tu bucket/*.json - nguon cho website *.tsudev.com va
-install.ps1 cua tsudev.com (tsudev-standards PACKAGING.md muc 6, 8), cung dang voi https://pkg.tsudev.com/catalog.json.
+"""Sinh catalog.json (danh muc may doc, schema 1) tu bucket/*.json - nguon cho website *.tsumind.com va
+install.ps1 cua tsumind.com (tsumind-standards PACKAGING.md muc 6, 8), cung dang voi https://pkg.tsumind.com/catalog.json.
 
 Tat dinh (khong dau thoi gian) va chi gom manifest dang co trong bucket - moi manifest tren main da qua CI cai thu
-that tren Windows. Goi doi ten (notes chua `scoop install tsudev/<ten moi>`) ghi `replacedBy`.
+that tren Windows. Goi doi ten (notes chua `scoop install tsumind/<ten moi>`) ghi `replacedBy`.
 
   python3 tools/catalog.py           # ghi catalog.json
   python3 tools/catalog.py --check   # CI: loi neu catalog.json cu so voi bucket/
@@ -42,7 +42,7 @@ def build() -> dict:
         m = json.loads(f.read_text(encoding="utf-8"))
         notes = m.get("notes", [])
         notes = "\n".join(notes) if isinstance(notes, list) else notes
-        moi = re.search(r"scoop install tsudev/([a-z0-9-]+)", notes or "")
+        moi = re.search(r"scoop install tsumind/([a-z0-9-]+)", notes or "")
         pkgs.append({
             "name": n,
             "version": m["version"],
@@ -53,8 +53,8 @@ def build() -> dict:
             "arch": sorted(m.get("architecture", {}).keys()) or ["any"],
             "commands": lenh(m.get("bin")),
             "replacedBy": moi.group(1) if moi and moi.group(1) != n else None,
-            "install": f"scoop install tsudev/{n}",
-            "installFull": f"scoop bucket add tsudev {BUCKET}; scoop install tsudev/{n}",
+            "install": f"scoop install tsumind/{n}",
+            "installFull": f"scoop bucket add tsumind {BUCKET}; scoop install tsumind/{n}",
         })
     ten = {p["name"] for p in pkgs}
     for p in pkgs:
@@ -63,8 +63,8 @@ def build() -> dict:
     return {
         "schema": 1,
         "channel": "scoop",
-        "bucket": {"name": "tsudev", "url": BUCKET},
-        "setup": [f"scoop bucket add tsudev {BUCKET}"],
+        "bucket": {"name": "tsumind", "url": BUCKET},
+        "setup": [f"scoop bucket add tsumind {BUCKET}"],
         "packages": pkgs,
     }
 

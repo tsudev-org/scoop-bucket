@@ -1,0 +1,31 @@
+# PLAN.md - `tsumind-org/scoop-bucket`
+
+Kế hoạch theo Phase (AGENT_PROTOCOL.md mục 4.3). Nguồn việc: phiếu trong `logs/handover/`.
+
+## Phase TM9 - Đổi sang TsuMIND, gói tên mới, gói tsutmylink (phiếu HD-0007, DP-0006, HD-0004)
+
+- [x] Đồng bộ bộ quy ước `v13.28.0` (`.standards/`, `scripts/check-standards.sh`, `scripts/sync-standards.sh`)
+- [x] Đổi tên gói thẳng, không cầu nối (NAMING_CONVENTION.md mục 21.1 thắng PACKAGING.md 2.2): `tsudev-files` → `tsufiles`, <!-- TMNC-EXCEPTION: tên gói cũ đã bỏ -->
+      `tsudev-trafficmonitor` → `tsutramon`, `tsudev-sound-db` → `sound-db`; bỏ `tsudev-contact`, `tsudev-swico`, `tsudev-lotus` <!-- TMNC-EXCEPTION: tên gói cũ đã bỏ -->
+- [x] `tsutramon`, `sound-db` lên `26.12.0101` theo Release mới (excavator đỏ từ 30/11 vì manifest tên cũ trỏ tệp/org cũ)
+- [x] Thêm `tsutmylink` `26.12.0401` (HD-0004), SHA-256 khớp `SHA256SUMS.txt` của Release
+- [x] Tên kho Scoop `tsumind` trong `catalog.json`/README (PACKAGING.md mục 1.1); trang chủ `*.tsumind.com` nào trả 200 thì đổi
+- [x] `NAMING_LEGACY=full NAMING_STRICT=1 .standards/scripts/check-naming.sh` đạt (chỗ giữ khai `allowlist-legacy.txt`)
+- [ ] PR chính xanh (catalog + cài thử thật trên Windows) và gộp
+- [ ] excavator chạy lại xanh sau khi gộp
+- [ ] Phiếu WEB cho website chính (catalog đổi tên gói) + nhắn phiên tsutmylink
+
+Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catalog.json khớp bucket.
+
+## Phase TM9b - Phần thuộc cổng `Bảo vệ bản quyền` (chờ chủ sở hữu duyệt)
+
+- [ ] PR riêng: bật `check-naming` (STRICT, LEGACY=full) trong `ci.yml`; `excavator.yml` đổi tên bot `tsumind-bot` + chú thích;
+      `scorecard.yml`, `bao-ve-ban-quyen.yml` chú thích tên mới; `bao-ve-ban-quyen-tu-kiem.yml` thêm `workflow_dispatch`
+- [ ] Cùng PR: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13, `NOTICE` tên TsuMIND
+- [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen/` (thêm `doi_ten_duoc_phep`) - PR riêng, chủ dự án duyệt
+- [ ] Sau khi gộp: gỡ các dòng tương ứng khỏi `allowlist-legacy.txt`
+
+## Phase TM9c - Host chưa có bản tsumind.com
+
+- [ ] `contact.tsumind.com`, `sound.tsumind.com` trả 200 (repo tsucontact, sound-db dựng) ⇒ đổi `homepage`, gỡ allowlist
+- [ ] Bản phát hành mới của tsucwico/tsufiles đổi tên tệp sang tên mới ⇒ excavator tự nhận (regex nhận cả hai), gỡ allowlist
