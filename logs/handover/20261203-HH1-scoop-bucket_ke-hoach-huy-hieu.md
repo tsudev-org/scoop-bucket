@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261203-HH1-scoop-bucket (`HD` + yêu cầu chủ dự án; Phase HH1 ở bộ quy ước)
 - **Từ**: `tsumind-org/tsumind-standards` (phiên `tsudev-standards`) - **Đến**: `tsumind-org/scoop-bucket` (`~/projects/scoop-bucket`)
 - **Thời điểm**: 03/12/2026
-- **Trạng thái**: ĐANG LÀM (mục 1-2 đã soạn, chờ gộp PR + chạy thử công cụ BP)
+- **Trạng thái**: ĐANG LÀM (mục 1-4 xong; hồ sơ 17475 chờ ủy quyền nộp)
 - **Ưu tiên / hạn**: trung bình - lập kế hoạch trong 7 ngày (10/12/2026); hồ sơ theo hạn trong kế hoạch
 - **Chuẩn**: bộ quy ước `13.2.0` - ADR-0012, `docs/CERTIFICATION.md` (PR tsumind-standards #204; trước khi gộp đọc trên nhánh `hh1-chuong-trinh-huy-hieu`)
 
@@ -48,3 +48,4 @@ hiệu/bản quyền (OpenSSF Best Practices, Microsoft, Google, nền tảng kh
     56 Met, 9 N/A, 2 Unmet (`warnings_strict`, `dynamic_analysis` - SUGGESTED). Còn: gộp PR ⇒ 👤 đăng nhập ⇒ chạy thử `new` + `fill`; NỘP chờ ủy quyền.
   - Mục 3: không có hồ sơ cửa hàng (repo chính là kênh Scoop).
   - Mục 4: repo đang ở bộ quy ước 13.28.0 (> 13.2.0).
+  - 04/12/2026 sau PR #54 (`2a58fd1`): `new` ⇒ id **17475**; `fill` chạy thử đủ 70 ô, trang báo 100%, CHƯA nộp - chờ chủ dự án ủy quyền (ADR-0012 mục 2.5).
