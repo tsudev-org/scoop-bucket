@@ -1,5 +1,7 @@
 # Scoop bucket chính thức của TsuMIND
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17475/badge)](https://www.bestpractices.dev/projects/17475)
+
 Cài các app/tool [TsuMIND](https://tsumind.com) trên Windows bằng [Scoop](https://scoop.sh) - không cần quyền quản trị.
 
 _English: the official [Scoop](https://scoop.sh) bucket for TsuMIND Windows apps and tools. Every manifest pins the SHA-256 of the
