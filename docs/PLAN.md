@@ -19,12 +19,12 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 ## Phase TM9b - Phần thuộc cổng `Bảo vệ bản quyền` (chờ chủ sở hữu duyệt)
 
-- [ ] PR #40 (đã mở, chờ duyệt): bật `check-naming` (STRICT, LEGACY=full) trong `ci.yml`; `excavator.yml` đổi tên bot `tsumind-bot` + chú thích;
+- [x] PR #40 (đã gộp 04/12/2026, `2357ebe`): bật `check-naming` (STRICT, LEGACY=full) trong `ci.yml`; `excavator.yml` đổi tên bot `tsumind-bot` + chú thích;
       `scorecard.yml`, `bao-ve-ban-quyen.yml` chú thích tên mới; `bao-ve-ban-quyen-tu-kiem.yml` thêm `workflow_dispatch`
 - [ ] Cùng PR: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13, `NOTICE` tên TsuMIND
-      (đã đưa vào PR #40, trừ `NOTICE`: chủ sở hữu quyết, mục 21.2 giữ thông báo bản quyền)
+      (đã gộp trong PR #40, trừ `NOTICE`: chủ sở hữu quyết, mục 21.2 giữ thông báo bản quyền)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen/` (thêm `doi_ten_duoc_phep`) - PR riêng, chủ dự án duyệt
-- [ ] Sau khi gộp: gỡ các dòng tương ứng khỏi `allowlist-legacy.txt`
+- [x] Sau khi gộp: gỡ các dòng tương ứng khỏi `allowlist-legacy.txt`
 
 ## Phase TM9c - Host chưa có bản tsumind.com
 
@@ -35,7 +35,7 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 - [x] PR nâng cấp riêng #42 (xếp chồng trên #40): checkout v7.0.1, scorecard-action v2.6.0, codeql upload-sarif; SHA khớp tag, đã rà thay đổi phá vỡ
 - [x] Đóng Dependabot #37 (chủ dự án cho phép 04/12/2026)
-- [ ] 👤 Chủ sở hữu duyệt #40 rồi #42
+- [x] 👤 Chủ sở hữu duyệt #40 rồi #42 - cả hai đã gộp 04/12/2026 (#42: `14b6379`); excavator xanh, không có bản mới (run 47332829872)
 - [ ] Sau lượt excavator cập nhật thật đầu tiên trên main: kiểm bước `git push` với checkout v7 (secret `bot` chỉ có trên main)
 
 ## Phase RQ1 - Cảnh báo bảo mật trên GitHub (phiếu RQ1)
