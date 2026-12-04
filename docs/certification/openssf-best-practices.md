@@ -6,7 +6,7 @@ Mỗi `Met` có bằng chứng kiểm được trên `main`; chỗ chưa đạt 
 
 _English: self-certification answers for the OpenSSF Best Practices passing level; every `Met` links to evidence on `main`._
 
-- Hồ sơ: chưa tạo (chủ hồ sơ sẽ là user 61041 = GitHub `tsumind-tsudev`)
+- Hồ sơ: chưa tạo (chủ hồ sơ sẽ là user 61041 của bestpractices.dev, như mọi hồ sơ trong sổ `CERTIFICATION.md` mục 6)
 - Đối chiếu: 04/12/2026, bộ quy ước 13.28.0
 - **Kết quả**: đang soạn; chỉ chạy thử `new` + `fill` sau khi `CONTRIBUTING.md`, `SECURITY.md`, mẫu Issue có trên `main`; nộp khi chủ dự án ủy quyền
 
