@@ -21,7 +21,8 @@ Tiêu chí nghiệm thu: CI `ci` xanh, excavator xanh, cổng tên đạt, catal
 
 - [ ] PR #40 (đã mở, chờ duyệt): bật `check-naming` (STRICT, LEGACY=full) trong `ci.yml`; `excavator.yml` đổi tên bot `tsumind-bot` + chú thích;
       `scorecard.yml`, `bao-ve-ban-quyen.yml` chú thích tên mới; `bao-ve-ban-quyen-tu-kiem.yml` thêm `workflow_dispatch`
-- [ ] Cùng PR #40: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13. `NOTICE`: chủ sở hữu quyết (mục 21.2 giữ thông báo bản quyền)
+- [ ] Cùng PR: liên kết `TRADEMARKS.md` mới (README dòng 43, AGENTS.md dòng 9), AGENTS.md dòng 13, `NOTICE` tên TsuMIND
+      (đã đưa vào PR #40, trừ `NOTICE`: chủ sở hữu quyết, mục 21.2 giữ thông báo bản quyền)
 - [ ] Nâng cổng bản quyền theo `.standards/templates/ban-quyen/` (thêm `doi_ten_duoc_phep`) - PR riêng, chủ dự án duyệt
 - [ ] Sau khi gộp: gỡ các dòng tương ứng khỏi `allowlist-legacy.txt`
 
